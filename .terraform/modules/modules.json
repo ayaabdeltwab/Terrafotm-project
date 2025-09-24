@@ -1,0 +1,1 @@
+{"Modules":[{"Key":"","Source":"","Dir":"."},{"Key":"alb","Source":"./modules/alb-module","Dir":"modules/alb-module"},{"Key":"asg","Source":"./modules/asg-module","Dir":"modules/asg-module"},{"Key":"ec2","Source":"./modules/ec2-module","Dir":"modules/ec2-module"},{"Key":"vpc","Source":"./modules/vpc-module","Dir":"modules/vpc-module"}]}
